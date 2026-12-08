@@ -1,0 +1,19 @@
+# Static analysis configuration for NoteNest.
+# Run `flutter analyze` from the project root to check the whole codebase.
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+    - ios/**
+    - linux/**
+    - macos/**
+    - windows/**
+    - web/**
+
+linter:
+  rules:
+    # Keep strings double-quoted only when interpolation is needed; the
+    # default Flutter lint set already enforces the important style rules.
+    prefer_single_quotes: false
